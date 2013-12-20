@@ -1,0 +1,1 @@
+Welcome to the drupal-media-mediahaven wiki!
