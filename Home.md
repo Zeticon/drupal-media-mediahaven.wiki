@@ -32,7 +32,7 @@ Adding media to a drupal node:
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=48da3d25bc5142c5a7d665525e1c8179e9020243e2b74af7bc17cf8bd7045c9db7bc60e6db664a6bb422dfa56fd510c1)
 <br/>
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=c6f7c395bac342e089b3297b51e75cd5827859d16a0e47c5bc8f59b7658d6cff26d409e1e119462cbbc5e9151ca75d0a)
-7. Embed object into node
+<p>The selected media item will be shown and before inserting this item into the text body, you must choose a display type.</p>
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=fdec380c4efe494d913f6ecbfd444f9df6ce80a4dc004417a3714e2d0155caa45efc2508d98343b6845d0201a4dc0302)
-8. Result
+<p>The selected media item is inserted into the body field and is now available for positioning into the text.
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=c73a9704d8d3417fba19576f3f2928c9b8f6d949a8ea49f2bc0b22650f71a091aafec20976084aec8ca69ec9987239ea)
