@@ -17,5 +17,10 @@ Adding media to a drupal node:
 5. Media Browser
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=b78de6327dee4595a8a67f5c8cb45023feca7de13e2143f4bbb450fa5711cd26f188ffa09e354956b80eb5ab56061913)
 6. Search and select
+![](http://zeticon.mediahaven.com/index.php/embed/image?img=09c52ef58f78492ab184e236e5a006ea4baa32c10d4c4946b4de5cbe57577047a5ca1629890141e9a3085f93d1946eb8)
+![](http://zeticon.mediahaven.com/index.php/embed/image?img=48da3d25bc5142c5a7d665525e1c8179e9020243e2b74af7bc17cf8bd7045c9db7bc60e6db664a6bb422dfa56fd510c1)
+![](http://zeticon.mediahaven.com/index.php/embed/image?img=c6f7c395bac342e089b3297b51e75cd5827859d16a0e47c5bc8f59b7658d6cff26d409e1e119462cbbc5e9151ca75d0a)
 7. Embed object into node
+![](http://zeticon.mediahaven.com/index.php/embed/image?img=fdec380c4efe494d913f6ecbfd444f9df6ce80a4dc004417a3714e2d0155caa45efc2508d98343b6845d0201a4dc0302)
 8. Result
+![](http://zeticon.mediahaven.com/index.php/embed/image?img=c73a9704d8d3417fba19576f3f2928c9b8f6d949a8ea49f2bc0b22650f71a091aafec20976084aec8ca69ec9987239ea)
