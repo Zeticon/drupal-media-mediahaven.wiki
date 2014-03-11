@@ -6,7 +6,9 @@ Welcome to the drupal-media-mediahaven wiki!
 ### Setting up the Wysiwyg profiles
 <p>Prior to setting up the Wysiwyg profiles make sure you have installed the editor of your choice and ensure that the editor is configured properly.</p>
 <p>Select "Configuration" from the admin navigation and in the "Content authoring" block click the "Wysiwyg profiles" link.</p>
+<a href="http://zeticon.mediahaven.com/index.php/image/watch/fdec380c4efe494d913f6ecbfd444f9df6ce80a4dc004417a3714e2d0155caa45efc2508d98343b6845d0201a4dc0302">
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=5a05acbe03bb4639a3c0b1ec9853878e9ce11cf84f7942c58ecd4d9661ffdc4ee02cf0e0d9904cc9a7de11e1488139df&w=1000)
+</a>
 
 ### Text Formats
 <p>There are 3 text formats available for editing nodes (Filtered / Full / Plain), next to each text format can you can select on of the installed Wysiwyg editors.</p>
