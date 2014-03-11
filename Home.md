@@ -5,9 +5,11 @@ Adding media to a drupal node:
 ### Setting up the Wysiwyg profiles
 <p>Select Configuration > Wysiwyg profiles from the menu</p>
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=5a05acbe03bb4639a3c0b1ec9853878e9ce11cf84f7942c58ecd4d9661ffdc4ee02cf0e0d9904cc9a7de11e1488139df)
-![](http://zeticon.mediahaven.com/index.php/embed/image?img=31f3460da50a4666a3774a2a9358aee300daff54d9cb4c9ba64c74b0e3a94701c1b50152f6a442379bc2937d4044da33)
+
 ### Text Formats
 <p>By default there are 3 text formats (Filtered / Full / Plain) available for use in the Wysiwyg. In theory you could enable 3 different editors, but for each selected editor the media browser must be enabled.</p>
+![](http://zeticon.mediahaven.com/index.php/embed/image?img=31f3460da50a4666a3774a2a9358aee300daff54d9cb4c9ba64c74b0e3a94701c1b50152f6a442379bc2937d4044da33)
+<br/>
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=b07a11dd9077408e98fc75fe6f65196aeb8e9809cbcf458fa1d067926911982609b5a6d4a96b47d48978546e6df5d1e1)
 
 ### Buttons and plugins
