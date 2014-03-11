@@ -1,9 +1,11 @@
 Welcome to the drupal-media-mediahaven wiki!
 
-Adding media to a drupal node:
+<p>This guide describes how to enable and use the Media Browser plugin in a Wysiwyg editor.</p>
+<p>Drupal natively supports over 10+ different editors, for this demo TinyMCE was used.</p>
 
 ### Setting up the Wysiwyg profiles
-<p>Select Configuration > Wysiwyg profiles from the menu</p>
+<p>Prior to setting up the Wysiwyg profiles make sure you have installed the editor of your choice and ensure that the editor is configured properly.</p>
+<p>Select "Configuration" from the admin navigation and in the "Content authoring" block click the "Wysiwyg profiles" link.</p>
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=5a05acbe03bb4639a3c0b1ec9853878e9ce11cf84f7942c58ecd4d9661ffdc4ee02cf0e0d9904cc9a7de11e1488139df)
 
 ### Text Formats
