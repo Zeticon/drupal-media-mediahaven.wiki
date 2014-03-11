@@ -1,6 +1,6 @@
 Welcome to the drupal-media-mediahaven wiki!
 
-<p>This guide describes how to enable and use the Media Browser plugin in a Wysiwyg editor.</p>
+<p>This guide describes how to enable and use the Media Browser plugin within a Wysiwyg editor.</p>
 <p>Drupal natively supports over 10+ different editors, for this demo TinyMCE was used.</p>
 
 ### Setting up the Wysiwyg profiles
