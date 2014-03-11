@@ -21,13 +21,16 @@ Adding media to a drupal node:
 <p>After returning to the "Buttons and Plugins" screen the Media Browser option will be unchecked, therefore you must repeat the previous step.</p>
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=a8d3012a24854bf0b1f261323ef91547301a5aa868d04852ba68dfdec79248b3584fb7950ba34988b2dfb69e41dc8bd4)
 
-### Using Mediahaven items in a node
-4. Create a new node / Edit an existing node
-5. Media Browser
+### Using Mediahaven items in a drupal node
+<p>To use a media item in a node you must ensure that the correct text format is selected. The dropdown box is located below the body textarea</p>
+<p>Activate the Media browser plugin by clicking the button highlighted on the screenshot. For demo purposes only one plugin has been enabled, normally the editor will have have a lot more options and plugins available.</p>
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=b78de6327dee4595a8a67f5c8cb45023feca7de13e2143f4bbb450fa5711cd26f188ffa09e354956b80eb5ab56061913)
-6. Search and select
+<p>The Media Browser will be shown, if multiple media modules are enabled, you might have to select the Mediahaven tab before using the search.</p>
+<p>Enter a searchterm and click the Apply-button.</p>
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=09c52ef58f78492ab184e236e5a006ea4baa32c10d4c4946b4de5cbe57577047a5ca1629890141e9a3085f93d1946eb8)
+<p>Select your desired media item by clicking the image, the selected image will become hightlighted with a yellow background. Confirm your selection by clicking the submit button.</p>
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=48da3d25bc5142c5a7d665525e1c8179e9020243e2b74af7bc17cf8bd7045c9db7bc60e6db664a6bb422dfa56fd510c1)
+<br/>
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=c6f7c395bac342e089b3297b51e75cd5827859d16a0e47c5bc8f59b7658d6cff26d409e1e119462cbbc5e9151ca75d0a)
 7. Embed object into node
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=fdec380c4efe494d913f6ecbfd444f9df6ce80a4dc004417a3714e2d0155caa45efc2508d98343b6845d0201a4dc0302)
