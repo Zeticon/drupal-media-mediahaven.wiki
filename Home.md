@@ -23,9 +23,8 @@ Welcome to the drupal-media-mediahaven wiki!
 <p>Enabling Media Tags to markup</p>
 <p>If you get the warning "The Convert Media tags to markup filter must be enabled for the Plain text format in order to use the Media browser WYSIWYG button." click the link and enable this option on the succeeding screen.</p>
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=ce767910b0fe4cd78fb96dd51825170a5786f3d1fa14478e895cbac4f063882f81025762bca44b57b8333552bf081641&w=1000)
-<p>After returning to the "Buttons and Plugins" screen the Media Browser option will be unchecked, therefore you must repeat the previous step.</p>
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=a8d3012a24854bf0b1f261323ef91547301a5aa868d04852ba68dfdec79248b3584fb7950ba34988b2dfb69e41dc8bd4&w=1000)
-
+<p>After returning to the "Buttons and Plugins" screen the Media Browser option will be unchecked, therefore you must repeat the previous step.</p>
 ### Using Mediahaven items in a drupal node
 <p>To use a media item in a node you must ensure that the correct text format is selected. The dropdown box is located below the body textarea</p>
 <p>Activate the Media browser plugin by clicking the button highlighted on the screenshot. For demo purposes only one plugin has been enabled, normally the editor will have have a lot more options and plugins available.</p>
