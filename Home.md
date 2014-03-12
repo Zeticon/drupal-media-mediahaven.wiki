@@ -17,12 +17,12 @@ Welcome to the drupal-media-mediahaven wiki!
 
 ### Buttons and plugins
 <p>Edit the Wysiwyg profile and select the "buttons and plugins" tabs</p>
-<p>Enable the "Media Browser" option (often the last of the options) and save the form.</p>
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=89e9bf06873b4e29a18299ed0d3fdad3548aaf56fa294796aeac656b35d59d767d60d37dcf1c41c59b4b821daad84826&w=1000)
-- Media Browser
-![](http://zeticon.mediahaven.com/index.php/embed/image?img=ce767910b0fe4cd78fb96dd51825170a5786f3d1fa14478e895cbac4f063882f81025762bca44b57b8333552bf081641&w=1000)
-- enable Media Tags to markup
+<p>Enable the "Media Browser" option (often the last of the options) and save the form.</p>
+![](http://zeticon.mediahaven.com/index.php/embed/image?img=ce3aedbb2a204f918edadf74fbda932dbbddae348e6a4baaa5e52ea5de8fbe3122e4af4024a548889719a76754f10ec4&w=1000)
+<p>Enabling Media Tags to markup</p>
 <p>If you get the warning "The Convert Media tags to markup filter must be enabled for the Plain text format in order to use the Media browser WYSIWYG button." click the link and enable this option on the succeeding screen.</p>
+![](http://zeticon.mediahaven.com/index.php/embed/image?img=ce767910b0fe4cd78fb96dd51825170a5786f3d1fa14478e895cbac4f063882f81025762bca44b57b8333552bf081641&w=1000)
 <p>After returning to the "Buttons and Plugins" screen the Media Browser option will be unchecked, therefore you must repeat the previous step.</p>
 ![](http://zeticon.mediahaven.com/index.php/embed/image?img=a8d3012a24854bf0b1f261323ef91547301a5aa868d04852ba68dfdec79248b3584fb7950ba34988b2dfb69e41dc8bd4&w=1000)
 
